@@ -1,0 +1,7 @@
+﻿namespace FitAIS
+{
+}
+
+namespace FitAIS
+{
+}
